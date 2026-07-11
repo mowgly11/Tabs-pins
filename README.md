@@ -1,7 +1,7 @@
 # Commander
 
 A tiny Windows desktop overlay for putting **named labels on top of any program**.
-Run one exe, create labels, and drag them anywhere on screen — or pin a label to a
+Run one exe, create labels, and drag them anywhere on screen - or pin a label to a
 specific window so it sticks to that window and follows it around.
 
 Commander lives in the **system tray** and runs quietly in the background. It can also
@@ -13,18 +13,18 @@ Commander lives in the **system tray** and runs quietly in the background. It ca
 
 ## Features
 
-- **Overlay labels** — glossy, rounded, always-readable pills you drop anywhere on screen.
-- **Two ways to create** — type a name and hit **Add**, or **drag** a fresh label out of
+- **Overlay labels** - glossy, rounded, always-readable pills you drop anywhere on screen.
+- **Two ways to create** - type a name and hit **Add**, or **drag** a fresh label out of
   the app and drop it exactly where you want.
-- **Pin to a window** — a label can stick to a specific window's top-left corner, follow
+- **Pin to a window** - a label can stick to a specific window's top-left corner, follow
   it as it moves, hide when it's minimized, and layer correctly (on top of *its* window,
   but still coverable by other windows).
-- **On-label controls** — every label carries a **×** (delete) and a **pin** button.
-- **Runs in the system tray** — no always-open window; click the tray icon to open the panel.
-- **Auto-label Claude Code terminals** — optionally drop a label named after the project
+- **On-label controls** - every label carries a **×** (delete) and a **pin** button.
+- **Runs in the system tray** - no always-open window; click the tray icon to open the panel.
+- **Auto-label Claude Code terminals** - optionally drop a label named after the project
   folder onto each Claude Code terminal you open, and remove it when that terminal closes.
-- **Remembers everything** — text, colour, size, position and pin state persist between runs.
-- No install and no Python required to run — it's a single self-contained `.exe`.
+- **Remembers everything** - text, colour, size, position and pin state persist between runs.
+- No install and no Python required to run - it's a single self-contained `.exe`.
 
 ---
 
@@ -32,24 +32,24 @@ Commander lives in the **system tray** and runs quietly in the background. It ca
 
 Double-click **`dist\Commander.exe`**.
 
-Commander starts **in the system tray** — the control panel does not pop up. A Commander
+Commander starts **in the system tray** - the control panel does not pop up. A Commander
 icon (a location-pin badge) appears in the tray.
 
 > On Windows 11, new tray icons start in the hidden **"^" overflow** flyout. Drag the
 > Commander icon onto the visible tray if you want it always in reach.
 
-- **Open the panel** — click the tray icon, or right-click it → **Open Commander**.
-- **Hide the panel** — click **Minimize**, or close the window (**✕**). It returns to the
+- **Open the panel** - click the tray icon, or right-click it → **Open Commander**.
+- **Hide the panel** - click **Minimize**, or close the window (**✕**). It returns to the
   tray and keeps running; your labels stay on screen.
-- **Quit** — right-click the tray icon → **Quit**, or use the panel's **Quit** button.
+- **Quit** - right-click the tray icon → **Quit**, or use the panel's **Quit** button.
 
 ---
 
 ## Using labels
 
 ### Create
-- **Type a name** in the box and press **＋ Add** (or Enter) — the label appears centered.
-- **Or drag it out** — press the **"Drag a new label onto the screen"** strip and drag;
+- **Type a name** in the box and press **＋ Add** (or Enter) - the label appears centered.
+- **Or drag it out** - press the **"Drag a new label onto the screen"** strip and drag;
   a new label is born under your cursor and drops wherever you release it.
 
 ### Move
@@ -62,10 +62,10 @@ it around. Click the pin button again to unpin.
 
 - The pin button is **filled** while pinned and a **ring** while free.
 - A pinned label sits **directly on top of its own window** in the stacking order: always
-  above that window, but any *other* window you bring forward will also cover it — it
+  above that window, but any *other* window you bring forward will also cover it - it
   belongs to its window, it does not float over everything.
 - It **hides** while its window is minimized and reappears when the window comes back.
-- Drag a pinned label to fine-tune where on the window it sits — the offset is remembered.
+- Drag a pinned label to fine-tune where on the window it sits - the offset is remembered.
 - You can also pin from the panel (**Pin to window** / **Unpin**) or the label's
   right-click menu.
 - **Free-floating (un-pinned) labels stay on top of everything**, like sticky notes.
@@ -75,17 +75,17 @@ Click the small **×** button on the label. (Or select it in the panel and hit *
 or right-click the label → **Delete**.)
 
 ### Edit
-- **Rename** — double-click the label, or select it and hit **Rename**.
-- **Recolour** — right-click → **Colour… / Next colour**, or the **Colour** button.
-- **Resize text** — right-click → **Bigger / Smaller**.
-- **Lock dragging** — freezes every label in place so you can't nudge them by accident.
+- **Rename** - double-click the label, or select it and hit **Rename**.
+- **Recolour** - right-click → **Colour… / Next colour**, or the **Colour** button.
+- **Resize text** - right-click → **Bigger / Smaller**.
+- **Lock dragging** - freezes every label in place so you can't nudge them by accident.
 
 ---
 
 ## Auto-label Claude Code terminals
 
 Commander can automatically drop a label named after the **project folder** onto each
-Claude Code terminal you open, pinned to that terminal window — and remove it when the
+Claude Code terminal you open, pinned to that terminal window - and remove it when the
 terminal closes.
 
 ### How it works
@@ -128,7 +128,7 @@ The hook lives in your global Claude Code settings, `~/.claude/settings.json`:
 - **Keep Commander running** in the tray. If it isn't running when a terminal opens,
   that session is skipped. Add `Commander.exe` to your Windows **Startup** folder so it's
   always available in the background.
-- The hook applies to **newly opened** terminals — an already-open session isn't
+- The hook applies to **newly opened** terminals - an already-open session isn't
   retroactively labelled.
 - **Windows Terminal** uses one window for all its tabs, so multiple Claude sessions in
   tabs of the same window share a handle and dedupe to a single label. Use separate
@@ -142,10 +142,10 @@ The hook lives in your global Claude Code settings, `~/.claude/settings.json`:
 
 Everything is saved automatically under `%APPDATA%\Commander\`:
 
-- `labels.json` — your saved labels (text, colour, size, position, pin state).
-- `requests\` — short-lived hand-off files from `--claude-register` (auto-consumed).
+- `labels.json` - your saved labels (text, colour, size, position, pin state).
+- `requests\` - short-lived hand-off files from `--claude-register` (auto-consumed).
 
-Auto-created Claude-session labels are **not** persisted — they exist only while their
+Auto-created Claude-session labels are **not** persisted - they exist only while their
 terminal is open.
 
 ---

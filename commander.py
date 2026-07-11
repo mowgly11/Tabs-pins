@@ -1119,7 +1119,7 @@ class Commander:
         self.lock_btn = RoundButton(r3, "Lock dragging",
                                     command=self.toggle_lock, bg=BG)
         self.lock_btn.pack(side="left", expand=True, fill="x", padx=(0, 3))
-        RoundButton(r3, "—  Minimize", command=self.minimize, bg=BG).pack(
+        RoundButton(r3, "Minimize", command=self.minimize, bg=BG).pack(
             side="left", expand=True, fill="x", padx=3)
         RoundButton(r3, "Quit", command=self.quit, bg=BG).pack(
             side="left", expand=True, fill="x", padx=(3, 0))
